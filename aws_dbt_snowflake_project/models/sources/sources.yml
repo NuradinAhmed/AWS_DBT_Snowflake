@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: staging
+    database: AIRBNB
+    schema: staging
+    tables:
+      - name: listings
+        description: "Source table for dbt models"
+      - name: bookings
+        description: "Source table for dbt models"
+      - name: hosts
+

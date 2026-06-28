@@ -17,6 +17,10 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   aws_dbt_snowflake_project:
-    +materialized: table
-    +schema: bronze
+    bronze:
+      +materialized: table
+      +schema: bronze
+    silver:
+      +materialized: table
+      +schema: silver
 
